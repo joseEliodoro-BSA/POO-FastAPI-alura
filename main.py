@@ -20,7 +20,7 @@ def get_restaurante(restaurante: str = Query(None)):
         if restaurante is None:
             return {"data": dados_json}
 
-        dados_restaurante = {}
+        dados_restaurante = []
         for item in dados_json:
             if item["Company"] == restaurante:
                 dados_restaurante.append({
